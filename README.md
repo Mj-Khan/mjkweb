@@ -1,3 +1,5 @@
+> **This portfolio has moved to https://mj-apk.vercel.app.** The site at mj-khan.github.io/mjkweb now redirects there. The Flutter source below is kept for reference.
+
 # Abdul Mujeeb Khan — Flutter Developer Portfolio
 
 **Live site:** [mj-khan.github.io](https://mj-khan.github.io)
